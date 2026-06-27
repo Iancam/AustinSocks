@@ -9,7 +9,7 @@ def redux(reducers, initState):
       state = reducer(copy.deepcopy(state), action)
     return state
 
-  return (applyReducers)
+  return (applyReducers, lambda: state)
 
 def historyReducerFactory():
   history = []
